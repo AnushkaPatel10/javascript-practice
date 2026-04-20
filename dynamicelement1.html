@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Click to Add Numbered List Items</title>
+</head>
+<body>
+
+    <ul id="container"></ul>
+    <button id="onclick">Click me</button>
+
+    <script>
+        const button = document.getElementById("onclick"); // har click pr ek no add hoga
+        
+        const container = document.getElementById("container");
+        let count = 1;
+
+        button.addEventListener("click", () => {
+            const el = document.createElement('li');
+            el.innerText = count;
+            container.appendChild(el);
+            count++;
+        });
+    </script>
+
+</body>
+</html>

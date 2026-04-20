@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <div>
+    <button onclick="handlebuttonclick()"> click Me </button>
+    <script>
+       //1. function handlebuttonclick(){
+          //  console.log ("That Button is clicked");
+           // alert ("Hey I am clicked ");
+        //}
+        const el = document.getElementById("click button");
+        function dosomething(){
+        console.log ("I am  clicked");}
+        el.addEventListener("click",dosomething);
+    </script>
+</body>
+</html>

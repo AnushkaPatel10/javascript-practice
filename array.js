@@ -1,0 +1,16 @@
+const student =["Anuu","Sudha","Anushka"];
+console.log(student);
+console.log (student.length);
+console.log(student [0]);
+student[1]='Anushkapatel' ;
+console.log(student);
+student.push('anuu');
+console.log(student);
+console.log (student.indexOf('sudha'));
+student.pop();
+console.log(student);
+student.reverse();
+student .forEach((val)=> console.log (val +'patel'));
+student .map((val)=> console.log (val +'1'));
+student.find ((val)=>val=='Sudha');
+student.findIndex ((val)=>val=='Sudha');
